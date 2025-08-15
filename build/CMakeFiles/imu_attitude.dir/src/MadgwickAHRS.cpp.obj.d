@@ -1,0 +1,26 @@
+CMakeFiles/imu_attitude.dir/src/MadgwickAHRS.cpp.obj: \
+ E:\Code\InertialNavigation\IMUAttitude\src\MadgwickAHRS.cpp \
+ D:/openCV/mingw64-8.1.0/lib/gcc/x86_64-w64-mingw32/8.1.0/include/c++/math.h \
+ D:/openCV/mingw64-8.1.0/lib/gcc/x86_64-w64-mingw32/8.1.0/include/c++/cmath \
+ D:/openCV/mingw64-8.1.0/lib/gcc/x86_64-w64-mingw32/8.1.0/include/c++/x86_64-w64-mingw32/bits/c++config.h \
+ D:/openCV/mingw64-8.1.0/lib/gcc/x86_64-w64-mingw32/8.1.0/include/c++/x86_64-w64-mingw32/bits/os_defines.h \
+ D:/openCV/mingw64-8.1.0/lib/gcc/x86_64-w64-mingw32/8.1.0/include/c++/x86_64-w64-mingw32/bits/cpu_defines.h \
+ D:/openCV/mingw64-8.1.0/lib/gcc/x86_64-w64-mingw32/8.1.0/include/c++/bits/cpp_type_traits.h \
+ D:/openCV/mingw64-8.1.0/lib/gcc/x86_64-w64-mingw32/8.1.0/include/c++/ext/type_traits.h \
+ D:/openCV/mingw64-8.1.0/x86_64-w64-mingw32/include/math.h \
+ D:/openCV/mingw64-8.1.0/x86_64-w64-mingw32/include/crtdefs.h \
+ D:/openCV/mingw64-8.1.0/x86_64-w64-mingw32/include/_mingw.h \
+ D:/openCV/mingw64-8.1.0/x86_64-w64-mingw32/include/_mingw_mac.h \
+ D:/openCV/mingw64-8.1.0/x86_64-w64-mingw32/include/_mingw_secapi.h \
+ D:/openCV/mingw64-8.1.0/x86_64-w64-mingw32/include/vadefs.h \
+ D:/openCV/mingw64-8.1.0/x86_64-w64-mingw32/include/sdks/_mingw_directx.h \
+ D:/openCV/mingw64-8.1.0/x86_64-w64-mingw32/include/sdks/_mingw_ddk.h \
+ D:/openCV/mingw64-8.1.0/lib/gcc/x86_64-w64-mingw32/8.1.0/include/c++/bits/std_abs.h \
+ D:/openCV/mingw64-8.1.0/x86_64-w64-mingw32/include/stdlib.h \
+ D:/openCV/mingw64-8.1.0/lib/gcc/x86_64-w64-mingw32/8.1.0/include-fixed/limits.h \
+ D:/openCV/mingw64-8.1.0/lib/gcc/x86_64-w64-mingw32/8.1.0/include-fixed/syslimits.h \
+ D:/openCV/mingw64-8.1.0/x86_64-w64-mingw32/include/limits.h \
+ D:/openCV/mingw64-8.1.0/x86_64-w64-mingw32/include/sec_api/stdlib_s.h \
+ D:/openCV/mingw64-8.1.0/lib/gcc/x86_64-w64-mingw32/8.1.0/include/c++/stdlib.h \
+ D:/openCV/mingw64-8.1.0/x86_64-w64-mingw32/include/malloc.h \
+ E:/Code/InertialNavigation/IMUAttitude/include/MadgwickAHRS.h
