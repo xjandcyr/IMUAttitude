@@ -96,11 +96,11 @@ def extract_imu_data(input_path, output_path):
             # 处理完成后的统计
             processing_time = datetime.now() - start_time
             
-            print("\n处理完成!")
-            print(f"总行数: {total_lines}")
-            print(f"提取的IMU数据行: {extracted_lines}")
-            print(f"耗时: {processing_time.total_seconds():.2f}秒")
-            print(f"输出文件: {output_path}")
+            print("complete!")
+            print(f"total_lines: {total_lines}")
+            print(f"extracted_lines: {extracted_lines}")
+            print(f"processing_time: {processing_time.total_seconds():.2f}秒")
+            print(f"output_path: {output_path}")
     
     except Exception as e:
         print(f"处理过程中出错: {str(e)}")
@@ -109,10 +109,10 @@ def extract_imu_data(input_path, output_path):
 
 if __name__ == "__main__":
     # 默认文件路径设置
-    path_string = "E:/Code/InertialNavigation/IMUAttitude/data"
+    path_string = "E:/Code/InertialNavigation/IMUAttitude/data/static_angle"
     # path_string = "C:/Users/17302/Desktop/A10开风机对姿态角的影响/10号机SN0090/风机地毯增压"
-    input_file = Path(path_string + "/all_to_90.log")     # 默认输入文件名
-    output_file = Path(path_string + "/all_to_90.txt")   # 默认输出文件名
+    input_file = Path(path_string + "/imu_attitude.log")     # 默认输入文件名
+    output_file = Path(path_string + "/imu_attitude.txt")   # 默认输出文件名
     
     # 如果有命令行参数则使用自定义路径
     if len(sys.argv) > 1:
